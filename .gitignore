@@ -14,11 +14,6 @@ __pycache__/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
-# Данные (исключаем всё, что не нужно)
-*.log
-*.db
-*.sqlite
-
 # Файлы IDE
 .vscode/
 .idea/
@@ -28,8 +23,33 @@ __pycache__/
 # Системные файлы
 .DS_Store
 Thumbs.db
+*.Zone.Identifier
 
 # Временные файлы
 *.tmp
 *.bak
 *.orig
+*.log
+*.db
+*.sqlite
+
+# Исключаем все, что начинается с data или datasets в любом месте
+**/data/
+**/datasets/
+data/
+datasets/
+
+# Исключаем все файлы данных
+*.csv
+*.json
+*.txt
+*.pkl
+
+# НО разрешаем конкретные файлы в src/data
+!src/data/
+!src/data/similar_recipes.csv
+!src/data/nutrition_facts.csv
+!src/data/best_model.pkl
+
+# Исключаем старую папку
+poli_src/
