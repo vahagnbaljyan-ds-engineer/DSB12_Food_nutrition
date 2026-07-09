@@ -119,7 +119,3 @@ if __name__ == '__main__':
             print(f"      URL: {recipe['url']}")
     else:
         print("   Похожих рецептов не найдено")
-    
-    print("\n" + "="*60)
-    print("✅ ТЕСТИРОВАНИЕ ЗАВЕРШЕНО")
-    print("="*60)
