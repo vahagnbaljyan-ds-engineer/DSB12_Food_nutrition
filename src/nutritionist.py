@@ -105,9 +105,8 @@ def main():
 if __name__ == '__main__':
     main()
 
-# python nutritionist.py saffron gin chile\ pepper
+# python nutritionist.py saffron gin chile
 # python nutritionist.py bread avocado cheese garlic
 # python nutritionist.py a b c garlic
 # python nutritionist.py bread avocado cheese garlic
-# python nutritionist.py bread avocado cheese garlic
-# python nutritionist.py bread avocado cheese garlic saffron gin chile\ pepper banana vodka wok yogurt zucchini
+# python nutritionist.py bread avocado cheese garlic saffron gin chile pepper banana vodka wok yogurt zucchini
